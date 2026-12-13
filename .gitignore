@@ -1,0 +1,67 @@
+# Laravel Dependencies & Build Artifacts
+vendor/
+node_modules/
+public/build/
+public/hot
+public/storage
+storage/*.key
+
+# Laravel Storage & Cache Files
+storage/app/*
+!storage/app/.gitignore
+!storage/app/public/
+storage/app/public/*
+!storage/app/public/.gitignore
+
+storage/framework/cache/*
+!storage/framework/cache/.gitignore
+storage/framework/sessions/*
+!storage/framework/sessions/.gitignore
+storage/framework/testing/*
+!storage/framework/testing/.gitignore
+storage/framework/views/*
+!storage/framework/views/.gitignore
+
+storage/logs/*
+!storage/logs/.gitignore
+
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+auth.json
+
+# Databases & SQL Dumps
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.sql
+*.sql.gz
+*.dump
+
+# Composer & NPM Lock / Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+
+# IDEs, Editors & OS Junk
+.vscode/
+.idea/
+.fleet/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+._*
